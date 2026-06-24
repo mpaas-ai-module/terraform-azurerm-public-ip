@@ -1,0 +1,10 @@
+terraform {
+  required_providers {
+    azurerm = {
+      source  = "hashicorp/azurerm"
+      version = ">= 3.22.0"  # PoC fork: relaxed
+    }
+  }
+}
+# PoC fork: embedded provider block removed (blocked depends_on/count/for_each)
+
